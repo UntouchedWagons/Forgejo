@@ -10,7 +10,7 @@ resources:
   - ciliumNetworkPolicy.yaml
   - TCPRoute.yaml
 
-secretGenerator:
+configMapGenerator:
   - name: forgejo-themes
     files:
       - resources/theme-github-auto.css
