@@ -77,15 +77,9 @@ spec:
           SESSION_LIFE_TIME: "1209600"
         webhook:
           ALLOWED_HOST_LIST: "*"
-        ui:
-          DEFAULT_THEME: forgejo-auto
-          THEMES: forgejo-auto,forgejo-light,forgejo-dark,github-auto,github-dark,github-light,github-soft-dark
     extraContainerVolumeMounts:
       - name: signing-key
         mountPath: /data/signing
-        readOnly: true
-      - name: forgejo-themes
-        mountPath: /data/gitea/public/assets/css
         readOnly: true
     extraInitVolumeMounts:
       - name: signing-key
@@ -96,9 +90,6 @@ spec:
         secret:
           secretName: forgejo-signing-key
           defaultMode: 0400
-      - name: forgejo-themes
-        configMap:
-          name: forgejo-themes
 
     httpRoute:
       enabled: true
