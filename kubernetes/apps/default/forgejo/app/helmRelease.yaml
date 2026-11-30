@@ -85,11 +85,19 @@ spec:
       - name: signing-key
         mountPath: /data/signing
         readOnly: true
+    extraVolumeMounts:
+      - name: forgejo-themes
+        readOnly: true
+        mountPath: '/data/gitea/public/assets/css'
     extraVolumes:
       - name: signing-key
         secret:
           secretName: forgejo-signing-key
           defaultMode: 0400
+      - name: forgejo-themes
+        secret:
+          secretName: forgejo-themes
+
     httpRoute:
       enabled: true
       hostnames:
