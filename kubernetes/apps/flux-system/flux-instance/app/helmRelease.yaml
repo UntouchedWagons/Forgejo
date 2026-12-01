@@ -11,6 +11,7 @@ spec:
   values:
     instance:
       sync:
+        interval: 10m
         kind: GitRepository
         url: https://github.com/UntouchedWagons/Forgejo.git
         ref: refs/heads/main
