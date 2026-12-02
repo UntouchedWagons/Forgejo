@@ -9,6 +9,15 @@
       "matchUpdateTypes": ["patch"],
       "automerge": true,
       "minimumReleaseAge": "3 days"
+    },
+    {
+      "description": "Exception: automerge minor releases for specific packages",
+      "matchPackageNames": [
+        "bpg/proxmox",
+        "sofka"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
     }
   ],
   "flux": {
