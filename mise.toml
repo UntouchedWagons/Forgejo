@@ -3,6 +3,7 @@
 FLATE_PATH = "{{config_root}}/kubernetes/apps"
 KUBECONFIG = "{{config_root}}/kubeconfig"
 TALOSCONFIG = "{{config_root}}/talos/_out/talosconfig"
+SOPS_AGE_KEY_FILE = "{{ env.HOME }}/.config/sops/age/age-pq.key"
 
 [tools]
 # Kubectl + Tools + Plugins
