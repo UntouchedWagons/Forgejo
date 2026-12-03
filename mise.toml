@@ -13,7 +13,7 @@ sofka = "0.40.0"
 
 # Flux Tools
 "aqua:fluxcd/flux2" = "2.10.0"
-"github:home-operations/flate" = "0.8.0"
+"github:home-operations/flate" = "0.8.1"
 
 # Helm + Plugins
 "aqua:helm" = "4.3.2"
