@@ -36,7 +36,7 @@ gum = '2.0.2'
 cilium-cli = "0.20.2"
 
 # Terraform
-terraform = "1.17.2"
+terraform = "1.17.3"
 
 [settings]
 # Hold back freshly published tool releases (supply-chain protection).
