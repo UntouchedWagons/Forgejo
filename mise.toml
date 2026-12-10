@@ -17,7 +17,7 @@ sofka = "0.43.0"
 
 # Helm + Plugins
 "aqua:helm" = "4.3.2"
-helmfile = "1.8.6"
+helmfile = "1.8.7"
 
 # Talos Stuff
 "aqua:talosctl" = "1.14.7"
