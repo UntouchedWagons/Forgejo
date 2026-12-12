@@ -7,7 +7,7 @@ SOPS_AGE_KEY_FILE = "{{ env.HOME }}/.config/sops/age/age-pq.key"
 
 [tools]
 # Kubectl + Tools + Plugins
-"aqua:kubectl" = "1.37.2"
+"aqua:kubectl" = "1.37.4"
 "github:cloudnative-pg/cloudnative-pg" = "1.31.0"
 sofka = "0.44.1"
 
