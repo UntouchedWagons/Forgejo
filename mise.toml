@@ -20,7 +20,7 @@ sofka = "0.44.1"
 helmfile = "1.9.0"
 
 # Talos Stuff
-"aqua:talosctl" = "1.14.7"
+"aqua:talosctl" = "1.14.8"
 "github:mirceanton/talstomize" = "1.0.5"
 
 # Misc Tools
