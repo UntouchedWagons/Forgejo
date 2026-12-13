@@ -28,7 +28,7 @@ just = "1.59.0"
 "github:terror/just-lsp" = "0.13.0"
 sops = "3.13.3"
 age = "1.4.0"
-yq = "4.54.3"
+yq = "4.55.1"
 krew = "0.5.0"
 gum = '2.0.2'
 
