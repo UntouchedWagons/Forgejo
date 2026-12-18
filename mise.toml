@@ -12,7 +12,7 @@ SOPS_AGE_KEY_FILE = "{{ env.HOME }}/.config/sops/age/age-pq.key"
 sofka = "0.44.1"
 
 # Flux Tools
-"aqua:fluxcd/flux2" = "2.10.0"
+"aqua:fluxcd/flux2" = "2.10.2"
 "github:home-operations/flate" = "0.8.1"
 
 # Helm + Plugins
