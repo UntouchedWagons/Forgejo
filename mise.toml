@@ -25,7 +25,7 @@ helmfile = "1.9.0"
 
 # Misc Tools
 just = "1.59.0"
-"github:terror/just-lsp" = "0.13.0"
+"github:terror/just-lsp" = "0.13.1"
 sops = "3.13.3"
 age = "1.4.0"
 yq = "4.55.1"
