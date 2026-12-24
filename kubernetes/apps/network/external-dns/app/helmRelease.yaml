@@ -44,8 +44,8 @@ spec:
     policy: sync
     sources:
       - gateway-httproute
-    txtOwnerId: main
-    txtPrefix: k8s.main.%{record_type}-
+    txtOwnerId: forgejo
+    txtPrefix: k8s.forgejo.%{record_type}-
     serviceMonitor:
       enabled: true
     domainFilters:
