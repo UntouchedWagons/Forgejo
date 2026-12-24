@@ -68,6 +68,31 @@ resource "proxmox_virtual_environment_vm" "socrates" {
   cdrom {
     file_id   = "local:iso/Talos-1.14.5-forgejo.iso"
     interface = "ide2"
-    enabled   = true
   }
+}
+
+## Unifi reservations
+
+data "unifi_network" "infrastructure" {
+  name = "Infrastructure"
+}
+
+locals {
+  reservations = {
+    socrates = {
+      mac  = "BC:24:11:6A:CA:2A"
+      ip   = "192.168.16.190"
+      dns  = "socrates.infrastructure.untouchedwagons.com"
+    }
+  }
+}
+
+resource "unifi_client" "devices" {
+  for_each = local.reservations
+
+  mac                 = each.value.mac
+  name                = each.key
+  fixed_ip            = each.value.ip
+  fixed_ip_network_id = data.unifi_network.infrastructure.id
+  local_dns_record    = each.value.dns
 }
