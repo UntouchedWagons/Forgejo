@@ -6,8 +6,8 @@ controlPlaneEndpoint: https://socrates.infrastructure.untouchedwagons.com:6443
 secrets: ./talos-secrets.yaml
 
 talosVersion: v1.14.4
+platform: nocloud
 
-# Talstomize only supports the metal platform so we have to specify what image to install
 installer:
   schematic:
     customization:
