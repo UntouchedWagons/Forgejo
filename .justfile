@@ -27,7 +27,7 @@ mod terraform "terraform"
 go:
     just talos go
     just bootstrap go
-    just zfs socrates /dev/sdb
+    just zfs socrates /dev/disk/by-partlabel/r-local-data
 
 [private]
 zfs node disk:

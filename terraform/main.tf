@@ -21,7 +21,7 @@ resource "proxmox_virtual_environment_vm" "socrates" {
   cpu {
     cores   = 6
     sockets = 1
-    type    = "x86-64-v4"
+    type    = "x86-64-v3"
     numa    = true
   }
 
@@ -36,17 +36,8 @@ resource "proxmox_virtual_environment_vm" "socrates" {
   # Disk Configuration
   disk {
     datastore_id = "local-zfs"
-    size         = 30 # Gigabytes
+    size         = 60 # Gigabytes
     interface    = "scsi0"
-    ssd          = true
-    discard      = "on"
-    file_format  = "raw"
-  }
-
-  disk {
-    datastore_id = "local-zfs"
-    size         = 30 # Gigabytes
-    interface    = "scsi1"
     ssd          = true
     discard      = "on"
     file_format  = "raw"

@@ -31,6 +31,7 @@ patches:
   - patches/filesystem-inotify-changes.yaml
   - patches/ntp.yaml
   - patches/zfs.yaml
+  - patches/ephemeral.yaml
 
 controlplanePatches:
   - patches/cilium-control.yaml
