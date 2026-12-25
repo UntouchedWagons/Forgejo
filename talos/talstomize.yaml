@@ -24,30 +24,17 @@ nodes:
   socrates.infrastructure.untouchedwagons.com:
     ip: 192.168.16.190
     kind: controlplane
-    patches:
-      - apiVersion: v1alpha1
-        kind: UnattendedInstallConfig
-        provisioning:
-          diskSelector:
-            match: disk.dev_path == "/dev/sda"
-      - apiVersion: v1alpha1
-        kind: TimeSyncConfig
-        ntp:
-          servers:
-            - time.cloudflare.com
 
 # Applied to every node, regardless of role.
 patches:
-  - patches/admission-control.yaml
+  - patches/install-disk.yaml
   - patches/filesystem-inotify-changes.yaml
+  - patches/ntp.yaml
   - patches/zfs.yaml
-  - patches/cilium.yaml
 
 controlplanePatches:
-  - apiVersion: v1alpha1
-    kind: KubeNodeConfig
-    taints:
-      node-role.kubernetes.io/control-plane:
-        $patch: delete
+  - patches/cilium-control.yaml
+  - patches/workloads-on-control.yaml
+  - patches/admission-control.yaml
 
 workerPatches: []

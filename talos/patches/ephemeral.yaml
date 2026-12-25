@@ -1,0 +1,15 @@
+apiVersion: v1alpha1
+kind: VolumeConfig
+name: EPHEMERAL
+provisioning:
+  maxSize: 20GiB
+---
+apiVersion: v1alpha1
+kind: RawVolumeConfig
+name: local-data # Name of the volume.
+# The provisioning describes how the volume is provisioned.
+provisioning:
+  # The disk selector expression.
+  diskSelector:
+    match: disk.transport == "virtio" # The Common Expression Language (CEL) expression to match the disk.
+  minSize: 2.5GiB
