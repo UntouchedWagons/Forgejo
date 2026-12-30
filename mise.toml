@@ -21,7 +21,7 @@ helmfile = "1.10.0"
 
 # Talos Stuff
 "aqua:talosctl" = "1.15.0"
-"github:mirceanton/talstomize" = "1.0.6"
+"github:mirceanton/talstomize" = "1.0.8"
 
 # Misc Tools
 just = "1.60.0"
